@@ -1,0 +1,1 @@
+This wiki page is part of the [Codewords](https://rmit.instructure.com/courses/76051/assignments) studio by Andy Simionato and Karen ann Donnachie.
