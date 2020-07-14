@@ -7,7 +7,7 @@
 * Links to relevant resources on the web (keep these annotated so you remember what they are and why you saved them)
 * Methods and techniques for coding (remember to use the insert code markdown so the code will appear correctly, it looks like this < > )
 * Anything else you find useful or interesting
-<br/><br/>
+<br/>
 Don't worry you can keep editing and improving your wiki each week. But we will be checking in often, so please don't leave everything to the last minute!
 
 
