@@ -1,1 +1,0 @@
-Some stuff we covered in Week 2 can go here.
