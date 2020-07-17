@@ -1,4 +1,5 @@
-**Welcome to the Codewords wiki!**
+** :alien: Welcome to the Codewords wiki! :alien: **
+
 <br/>Here we will gather new definitions, methods and other material over the duration of the course.
 <br/>You should also maintain your own wiki over the duration of the course, you can start by copy and pasting this markdown into your own github. Then each week you can add your own learning outcomes, which include:
 <br/>
