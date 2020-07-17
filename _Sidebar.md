@@ -1,9 +1,1 @@
-* Sidebar topic 1
-* other Sidebar topic
-* other Sidebar topic
-* other Sidebar topic
-* other Sidebar topic
-* other Sidebar topic
-* other Sidebar topic
-
-End of the sidebar
+This wiki will collect all the material we gather as a class over the semester.
