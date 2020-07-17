@@ -12,7 +12,7 @@
 Don't worry you can keep editing and improving your wiki each week. But we will be checking in often, so please don't leave everything to the last minute!
 <br/>
 References:
-To learn about Github markdown (a particular flavour of markdown language) you can look here~~>
+To learn about Github markdown (a particular flavour of markdown language) you can look here:
 https://guides.github.com/features/mastering-markdown/
 
 
