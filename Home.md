@@ -13,5 +13,5 @@ Don't worry you can keep editing and improving your wiki each week. But we will 
 <br/>
 References.
 To learn more about Github markdown (i.e. for formatting your pages) you can look here~~
-[Mastering markdown](https://guides.github.com/features/mastering-markdown/)
-
+[Mastering markdown](https://guides.github.com/features/mastering-markdown)
+[GitHub](http://github.com)
